@@ -8,7 +8,11 @@
       "type": "channel",
       "owner": "Правительство Калужской области",
       "link": "https://max.ru/id5806001866_gos",
-      "tags": ["губернатор", "новости", "власть"]
+      "tags": [
+        "губернатор",
+        "новости",
+        "власть"
+      ]
     },
     {
       "id": "channel-zaks",
@@ -18,7 +22,9 @@
       "type": "form",
       "owner": "Законодательное Собрание Калужской области",
       "link": "https://forms.gle/pwNgQB6HZCcSbQNe6",
-      "category_ids": ["incidents"]
+      "category_ids": [
+        "incidents"
+      ]
     },
     {
       "id": "channel-mfc",
@@ -28,7 +34,10 @@
       "type": "site",
       "owner": "МФЦ Калужской области",
       "link": "https://www.samregion.ru/",
-      "category_ids": ["social", "housing"]
+      "category_ids": [
+        "social",
+        "housing"
+      ]
     },
     {
       "id": "channel-kaluga-news",
@@ -38,7 +47,10 @@
       "type": "chatbot",
       "owner": "Калужские новости",
       "link": "https://max.ru/kaluganews",
-      "tags": ["новости", "регион"]
+      "tags": [
+        "новости",
+        "регион"
+      ]
     },
     {
       "id": "channel-kaluga-news-2",
@@ -48,7 +60,10 @@
       "type": "chatbot",
       "owner": "Калужские новости",
       "link": "https://max.ru/kaluganews",
-      "tags": ["новости", "регион"]
+      "tags": [
+        "новости",
+        "регион"
+      ]
     },
     {
       "id": "channel-kaluga-news-3",
@@ -58,7 +73,10 @@
       "type": "chatbot",
       "owner": "Калужские новости",
       "link": "https://max.ru/kaluganews",
-      "tags": ["новости", "регион"]
+      "tags": [
+        "новости",
+        "регион"
+      ]
     },
     {
       "id": "channel-kaluga-news-4",
@@ -68,7 +86,10 @@
       "type": "chatbot",
       "owner": "Калужские новости",
       "link": "https://max.ru/kaluganews",
-      "tags": ["новости", "регион"]
+      "tags": [
+        "новости",
+        "регион"
+      ]
     },
     {
       "id": "channel-kaluga-news-5",
@@ -78,7 +99,10 @@
       "type": "chatbot",
       "owner": "Калужские новости",
       "link": "https://max.ru/kaluganews",
-      "tags": ["новости", "регион"]
+      "tags": [
+        "новости",
+        "регион"
+      ]
     },
     {
       "id": "channel-kaluga-news-6",
@@ -88,8 +112,11 @@
       "type": "chatbot",
       "owner": "Калужские новости",
       "link": "https://max.ru/kaluganews",
-      "tags": ["новости", "регион"]
-    }, 
+      "tags": [
+        "новости",
+        "регион"
+      ]
+    },
     {
       "id": "kaluga-official-channel",
       "name": "Калужская область | Официальный канал",
@@ -98,17 +125,21 @@
       "type": "channel",
       "owner": "Правительство Калужской области",
       "link": "https://max.ru/channel/kaluga_official",
-      "tags": ["новости", "власть", "регион", "анонсы"]
+      "tags": [
+        "новости",
+        "власть",
+        "регион",
+        "анонсы"
+      ]
     }
   ],
   "categories": [
-	{
+    {
       "id": "omsu",
       "name": "Администрации муниципальных образований",
       "icon": "pravitelstvo.png",
       "show_on_main": true
     },
-  
     {
       "id": "housing",
       "name": "Дом и ЖКХ",
@@ -127,128 +158,232 @@
       "icon": "transport.png",
       "show_on_main": true
     },
-    { "id": "health", "name": "Здоровье", "icon": "health.png", "show_on_main": true },
-    { "id": "culture", "name": "Культура", "icon": "culture.png", "show_on_main": true },
-    { "id": "education", "name": "Образование" },
-    { "id": "social", "name": "Соцподдержка" },
-    { "id": "ecology", "name": "Экология" },
-    { "id": "incidents", "name": "Происшествия" },
-    { "id": "business", "name": "Бизнес" },
-    { "id": "employment", "name": "Работа и занятость" },
-    { "id": "sport", "name": "Спорт" },
-    { "id": "tourism", "name": "Туризм" }
+    {
+      "id": "health",
+      "name": "Здоровье",
+      "icon": "health.png",
+      "show_on_main": true
+    },
+    {
+      "id": "culture",
+      "name": "Культура",
+      "icon": "culture.png",
+      "show_on_main": true
+    },
+    {
+      "id": "education",
+      "name": "Образование"
+    },
+    {
+      "id": "social",
+      "name": "Соцподдержка"
+    },
+    {
+      "id": "ecology",
+      "name": "Экология"
+    },
+    {
+      "id": "incidents",
+      "name": "Происшествия"
+    },
+    {
+      "id": "business",
+      "name": "Бизнес"
+    },
+    {
+      "id": "employment",
+      "name": "Работа и занятость"
+    },
+    {
+      "id": "sport",
+      "name": "Спорт"
+    },
+    {
+      "id": "tourism",
+      "name": "Туризм"
+    }
   ],
   "services": [
-		{
-			"id": "id5829732132_gos",
-			"name": "Администрация Богословского сельсовета Пензенского района",
-			"description": "АДМИНИСТРАЦИЯ СЕЛЬСКОГО ПОСЕЛЕНИЯ БОГОСЛОВСКИЙ СЕЛЬСОВЕТ МУНИЦИПАЛЬНОГО РАЙОНА ПЕНЗЕНСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
-			"icon": "pravitelstvo.png",
-			"type": "channel",
-			"owner": "Администрация Богословского сельсовета Пензенского района",
-			"link": "https://max.ru/id5829732132_gos",
-			"tags": ["ОМСУ", "администрация", "муниципалитет", "органы местного самоуправления"],
-			"category_ids": ["omsu"]
-		},
-		{
-			"id": "id5829010916_gos",
-			"name": "Администрация Большееланского сельсовета Пензенского района",
-			"description": "АДМИНИСТРАЦИЯ СЕЛЬСКОГО ПОСЕЛЕНИЯ БОЛЬШЕЕЛАНСКИЙ СЕЛЬСОВЕТ МУНИЦИПАЛЬНОГО РАЙОНА ПЕНЗЕНСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
-			"icon": "pravitelstvo.png",
-			"type": "channel",
-			"owner": "Администрация Большееланского сельсовета Пензенского района",
-			"link": "https://max.ru/id5829010916_gos",
-			"tags": ["ОМСУ", "администрация", "муниципалитет", "органы местного самоуправления"],
-			"category_ids": ["omsu"]
-		},
-		{
-			"id": "id5809901110_gos",
-			"name": "Администрация Грабовского сельсовета Бессоновского района",
-			"description": "АДМИНИСТРАЦИЯ СЕЛЬСКОГО ПОСЕЛЕНИЯ ГРАБОВСКИЙ СЕЛЬСОВЕТ МУНИЦИПАЛЬНОГО РАЙОНА БЕССОНОВСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
-			"icon": "pravitelstvo.png",
-			"type": "channel",
-			"owner": "Администрация Грабовского сельсовета Бессоновского района",
-			"link": "https://max.ru/id5809901110_gos",
-			"tags": ["ОМСУ", "администрация", "муниципалитет", "органы местного самоуправления"],
-			"category_ids": ["omsu"]
-		},
-		{
-			"id": "id5806001866_gos",
-			"name": "Администрация Троицкого сельсовета Башмаковского района",
-			"description": "АДМИНИСТРАЦИЯ СЕЛЬСКОГО ПОСЕЛЕНИЯ ТРОИЦКИЙ СЕЛЬСОВЕТ МУНИЦИПАЛЬНОГО РАЙОНА БАШМАКОВСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
-			"icon": "pravitelstvo.png",
-			"type": "channel",
-			"owner": "Администрация Троицкого сельсовета Башмаковского района",
-			"link": "https://max.ru/id5806001866_gos",
-			"tags": ["ОМСУ", "администрация", "муниципалитет", "органы местного самоуправления"],
-			"category_ids": ["omsu"]
-		},
-		{
-			"id": "id5806003912_gos",
-			"name": "Администрация Башмаковского района",
-			"description": "АДМИНИСТРАЦИЯ БАШМАКОВСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
-			"icon": "pravitelstvo.png",
-			"type": "channel",
-			"owner": "Администрация Башмаковского района",
-			"link": "https://max.ru/id5806003912_gos",
-			"tags": ["ОМСУ", "администрация", "муниципалитет", "органы местного самоуправления"],
-			"category_ids": ["omsu"]
-		},
-		{
-			"id": "id5808003548_gos",
-			"name": "Администрация Бековского района",
-			"description": "АДМИНИСТРАЦИЯ БЕКОВСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
-			"icon": "pravitelstvo.png",
-			"type": "channel",
-			"owner": "Администрация Бековского района",
-			"link": "https://max.ru/id5808003548_gos",
-			"tags": ["ОМСУ", "администрация", "муниципалитет", "органы местного самоуправления"],
-			"category_ids": ["omsu"]
-		},
-		{
-			"id": "id5810005285_gos",
-			"name": "Администрация Белинского района",
-			"description": "АДМИНИСТРАЦИЯ БЕЛИНСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
-			"icon": "pravitelstvo.png",
-			"type": "channel",
-			"owner": "Администрация Белинского района",
-			"link": "https://max.ru/id5810005285_gos",
-			"tags": ["ОМСУ", "администрация", "муниципалитет", "органы местного самоуправления"],
-			"category_ids": ["omsu"]
-		},
-		{
-			"id": "id5809026139_gos",
-			"name": "Администрация Бессоновского района",
-			"description": "АДМИНИСТРАЦИЯ БЕССОНОВСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
-			"icon": "pravitelstvo.png",
-			"type": "channel",
-			"owner": "Администрация Бессоновского района",
-			"link": "https://max.ru/id5809026139_gos",
-			"tags": ["ОМСУ", "администрация", "муниципалитет", "органы местного самоуправления"],
-			"category_ids": ["omsu"]
-		},
-		{
-			"id": "id5811002495_gos",
-			"name": "Администрация Вадинского района",
-			"description": "АДМИНИСТРАЦИЯ ВАДИНСКОГО РАЙОНА ПЕНЗЕНСКОЙ ОБЛАСТИ",
-			"icon": "pravitelstvo.png",
-			"type": "channel",
-			"owner": "Администрация Вадинского района",
-			"link": "https://max.ru/id5811002495_gos",
-			"tags": ["ОМСУ", "администрация", "муниципалитет", "органы местного самоуправления"],
-			"category_ids": ["omsu"]
-		},
-		{
-			"id": "id5803001681_gos",
-			"name": "Администрация города Кузнецка",
-			"description": "АДМИНИСТРАЦИЯ ГОРОДА КУЗНЕЦКА ПЕНЗЕНСКОЙ ОБЛАСТИ",
-			"icon": "pravitelstvo.png",
-			"type": "channel",
-			"owner": "Администрация города Кузнецка",
-			"link": "https://max.ru/id5803001681_gos",
-			"tags": ["ОМСУ", "администрация", "муниципалитет", "органы местного самоуправления"],
-			"category_ids": ["omsu"]
-		},
+    {
+      "id": "id5829732132_gos",
+      "name": "Администрация Богословского сельсовета Пензенского района",
+      "description": "АДМИНИСТРАЦИЯ СЕЛЬСКОГО ПОСЕЛЕНИЯ БОГОСЛОВСКИЙ СЕЛЬСОВЕТ МУНИЦИПАЛЬНОГО РАЙОНА ПЕНЗЕНСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
+      "icon": "pravitelstvo.png",
+      "type": "channel",
+      "owner": "Администрация Богословского сельсовета Пензенского района",
+      "link": "https://max.ru/id5829732132_gos",
+      "tags": [
+        "ОМСУ",
+        "администрация",
+        "муниципалитет",
+        "органы местного самоуправления"
+      ],
+      "category_ids": [
+        "omsu"
+      ]
+    },
+    {
+      "id": "id5829010916_gos",
+      "name": "Администрация Большееланского сельсовета Пензенского района",
+      "description": "АДМИНИСТРАЦИЯ СЕЛЬСКОГО ПОСЕЛЕНИЯ БОЛЬШЕЕЛАНСКИЙ СЕЛЬСОВЕТ МУНИЦИПАЛЬНОГО РАЙОНА ПЕНЗЕНСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
+      "icon": "pravitelstvo.png",
+      "type": "channel",
+      "owner": "Администрация Большееланского сельсовета Пензенского района",
+      "link": "https://max.ru/id5829010916_gos",
+      "tags": [
+        "ОМСУ",
+        "администрация",
+        "муниципалитет",
+        "органы местного самоуправления"
+      ],
+      "category_ids": [
+        "omsu"
+      ]
+    },
+    {
+      "id": "id5809901110_gos",
+      "name": "Администрация Грабовского сельсовета Бессоновского района",
+      "description": "АДМИНИСТРАЦИЯ СЕЛЬСКОГО ПОСЕЛЕНИЯ ГРАБОВСКИЙ СЕЛЬСОВЕТ МУНИЦИПАЛЬНОГО РАЙОНА БЕССОНОВСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
+      "icon": "pravitelstvo.png",
+      "type": "channel",
+      "owner": "Администрация Грабовского сельсовета Бессоновского района",
+      "link": "https://max.ru/id5809901110_gos",
+      "tags": [
+        "ОМСУ",
+        "администрация",
+        "муниципалитет",
+        "органы местного самоуправления"
+      ],
+      "category_ids": [
+        "omsu"
+      ]
+    },
+    {
+      "id": "id5806001866_gos",
+      "name": "Администрация Троицкого сельсовета Башмаковского района",
+      "description": "АДМИНИСТРАЦИЯ СЕЛЬСКОГО ПОСЕЛЕНИЯ ТРОИЦКИЙ СЕЛЬСОВЕТ МУНИЦИПАЛЬНОГО РАЙОНА БАШМАКОВСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
+      "icon": "pravitelstvo.png",
+      "type": "channel",
+      "owner": "Администрация Троицкого сельсовета Башмаковского района",
+      "link": "https://max.ru/id5806001866_gos",
+      "tags": [
+        "ОМСУ",
+        "администрация",
+        "муниципалитет",
+        "органы местного самоуправления"
+      ],
+      "category_ids": [
+        "omsu"
+      ]
+    },
+    {
+      "id": "id5806003912_gos",
+      "name": "Администрация Башмаковского района",
+      "description": "АДМИНИСТРАЦИЯ БАШМАКОВСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
+      "icon": "pravitelstvo.png",
+      "type": "channel",
+      "owner": "Администрация Башмаковского района",
+      "link": "https://max.ru/id5806003912_gos",
+      "tags": [
+        "ОМСУ",
+        "администрация",
+        "муниципалитет",
+        "органы местного самоуправления"
+      ],
+      "category_ids": [
+        "omsu"
+      ]
+    },
+    {
+      "id": "id5808003548_gos",
+      "name": "Администрация Бековского района",
+      "description": "АДМИНИСТРАЦИЯ БЕКОВСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
+      "icon": "pravitelstvo.png",
+      "type": "channel",
+      "owner": "Администрация Бековского района",
+      "link": "https://max.ru/id5808003548_gos",
+      "tags": [
+        "ОМСУ",
+        "администрация",
+        "муниципалитет",
+        "органы местного самоуправления"
+      ],
+      "category_ids": [
+        "omsu"
+      ]
+    },
+    {
+      "id": "id5810005285_gos",
+      "name": "Администрация Белинского района",
+      "description": "АДМИНИСТРАЦИЯ БЕЛИНСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
+      "icon": "pravitelstvo.png",
+      "type": "channel",
+      "owner": "Администрация Белинского района",
+      "link": "https://max.ru/id5810005285_gos",
+      "tags": [
+        "ОМСУ",
+        "администрация",
+        "муниципалитет",
+        "органы местного самоуправления"
+      ],
+      "category_ids": [
+        "omsu"
+      ]
+    },
+    {
+      "id": "id5809026139_gos",
+      "name": "Администрация Бессоновского района",
+      "description": "АДМИНИСТРАЦИЯ БЕССОНОВСКИЙ РАЙОН ПЕНЗЕНСКОЙ ОБЛАСТИ",
+      "icon": "pravitelstvo.png",
+      "type": "channel",
+      "owner": "Администрация Бессоновского района",
+      "link": "https://max.ru/id5809026139_gos",
+      "tags": [
+        "ОМСУ",
+        "администрация",
+        "муниципалитет",
+        "органы местного самоуправления"
+      ],
+      "category_ids": [
+        "omsu"
+      ]
+    },
+    {
+      "id": "id5811002495_gos",
+      "name": "Администрация Вадинского района",
+      "description": "АДМИНИСТРАЦИЯ ВАДИНСКОГО РАЙОНА ПЕНЗЕНСКОЙ ОБЛАСТИ",
+      "icon": "pravitelstvo.png",
+      "type": "channel",
+      "owner": "Администрация Вадинского района",
+      "link": "https://max.ru/id5811002495_gos",
+      "tags": [
+        "ОМСУ",
+        "администрация",
+        "муниципалитет",
+        "органы местного самоуправления"
+      ],
+      "category_ids": [
+        "omsu"
+      ]
+    },
+    {
+      "id": "id5803001681_gos",
+      "name": "Администрация города Кузнецка",
+      "description": "АДМИНИСТРАЦИЯ ГОРОДА КУЗНЕЦКА ПЕНЗЕНСКОЙ ОБЛАСТИ",
+      "icon": "pravitelstvo.png",
+      "type": "channel",
+      "owner": "Администрация города Кузнецка",
+      "link": "https://max.ru/id5803001681_gos",
+      "tags": [
+        "ОМСУ",
+        "администрация",
+        "муниципалитет",
+        "органы местного самоуправления"
+      ],
+      "category_ids": [
+        "omsu"
+      ]
+    },
     {
       "id": "zhkh-emergency",
       "name": "Аварийная служба ЖКХ",
@@ -257,8 +392,15 @@
       "type": "chatbot",
       "owner": "Администрация Калужской области",
       "link": "https://max.ru/bot/zhkh_kaluga",
-      "tags": ["коммуналка", "водоснабжение", "отопление", "авария"],
-      "category_ids": ["housing"],
+      "tags": [
+        "коммуналка",
+        "водоснабжение",
+        "отопление",
+        "авария"
+      ],
+      "category_ids": [
+        "housing"
+      ],
       "popular": true
     },
     {
@@ -269,8 +411,14 @@
       "type": "chatbot",
       "owner": "ГУ МЧС по Калужской области",
       "link": "https://max.ru/bot/mchs_kaluga",
-      "tags": ["МЧС", "чрезвычайная ситуация", "пожар"],
-      "category_ids": ["incidents"],
+      "tags": [
+        "МЧС",
+        "чрезвычайная ситуация",
+        "пожар"
+      ],
+      "category_ids": [
+        "incidents"
+      ],
       "popular": true,
       "federal": true
     },
@@ -282,8 +430,14 @@
       "type": "chatbot",
       "owner": "МУП Водоканал",
       "link": "https://max.ru/bot/vodokanal_kaluga",
-      "tags": ["вода", "водоканал", "отключение"],
-      "category_ids": ["housing"]
+      "tags": [
+        "вода",
+        "водоканал",
+        "отключение"
+      ],
+      "category_ids": [
+        "housing"
+      ]
     },
     {
       "id": "road-incidents",
@@ -293,8 +447,15 @@
       "type": "chatbot",
       "owner": "Министерство транспорта Калужской области",
       "link": "https://max.ru/bot/roads_kaluga",
-      "tags": ["дороги", "перекрытия", "ДТП"],
-      "category_ids": ["transport", "incidents"]
+      "tags": [
+        "дороги",
+        "перекрытия",
+        "ДТП"
+      ],
+      "category_ids": [
+        "transport",
+        "incidents"
+      ]
     },
     {
       "id": "zashchitnik",
@@ -304,8 +465,15 @@
       "type": "chatbot",
       "owner": "Правительство Калужской области",
       "link": "https://max.ru/bot/zashchitnik_kaluga",
-      "tags": ["поддержка", "льготы", "СВО"],
-      "category_ids": ["social", "family"],
+      "tags": [
+        "поддержка",
+        "льготы",
+        "СВО"
+      ],
+      "category_ids": [
+        "social",
+        "family"
+      ],
       "popular": true
     },
     {
@@ -316,7 +484,9 @@
       "type": "chatbot",
       "owner": "Региональный оператор по обращению с отходами Калужской области",
       "link": "https://max.ru/bot/eco_kaluga",
-      "category_ids": ["ecology"]
+      "category_ids": [
+        "ecology"
+      ]
     },
     {
       "id": "sport-ministry",
@@ -326,7 +496,12 @@
       "type": "chatbot",
       "owner": "Министерство спорта Калужской области",
       "link": "https://max.ru/bot/sport_kaluga",
-      "category_ids": ["sport", "health", "education", "family"]
+      "category_ids": [
+        "sport",
+        "health",
+        "education",
+        "family"
+      ]
     },
     {
       "id": "wifi-points",
@@ -336,8 +511,14 @@
       "type": "chatbot",
       "owner": "Правительство Калужской области",
       "link": "https://max.ru/bot/wifi_kaluga",
-      "tags": ["WiFi", "интернет", "парки"],
-      "category_ids": ["culture"]
+      "tags": [
+        "WiFi",
+        "интернет",
+        "парки"
+      ],
+      "category_ids": [
+        "culture"
+      ]
     },
     {
       "id": "culture-tourism",
@@ -347,8 +528,15 @@
       "type": "chatbot",
       "owner": "Министерство культуры Калужской области",
       "link": "https://max.ru/bot/culture_kaluga",
-      "tags": ["культура", "туризм", "музеи"],
-      "category_ids": ["culture", "tourism"]
+      "tags": [
+        "культура",
+        "туризм",
+        "музеи"
+      ],
+      "category_ids": [
+        "culture",
+        "tourism"
+      ]
     },
     {
       "id": "employment-trudvsem",
@@ -358,8 +546,14 @@
       "type": "site",
       "owner": "Минтруд России",
       "link": "https://trudvsem.ru",
-      "tags": ["работа", "вакансии", "служба занятости"],
-      "category_ids": ["employment"],
+      "tags": [
+        "работа",
+        "вакансии",
+        "служба занятости"
+      ],
+      "category_ids": [
+        "employment"
+      ],
       "federal": true
     },
     {
@@ -370,8 +564,13 @@
       "type": "site",
       "owner": "Минцифры России",
       "link": "https://www.gosuslugi.ru",
-      "tags": ["госуслуги", "документы"],
-      "category_ids": ["social"],
+      "tags": [
+        "госуслуги",
+        "документы"
+      ],
+      "category_ids": [
+        "social"
+      ],
       "popular": true,
       "federal": true
     },
@@ -383,8 +582,14 @@
       "type": "site",
       "owner": "Министерство образования Калужской области",
       "link": "https://edu.kaluga.ru",
-      "tags": ["школа", "дневник", "оценки"],
-      "category_ids": ["education"]
+      "tags": [
+        "школа",
+        "дневник",
+        "оценки"
+      ],
+      "category_ids": [
+        "education"
+      ]
     },
     {
       "id": "test-minzdrav",
@@ -394,8 +599,14 @@
       "type": "site",
       "owner": "Министерство здравоохранения Калужской области",
       "link": "https://minzdrav.kaluga.ru",
-      "tags": ["врач", "поликлиника", "запись"],
-      "category_ids": ["health"],
+      "tags": [
+        "врач",
+        "поликлиника",
+        "запись"
+      ],
+      "category_ids": [
+        "health"
+      ],
       "popular": true
     },
     {
@@ -406,8 +617,13 @@
       "type": "site",
       "owner": "Минцифры России",
       "link": "https://www.gosuslugi.ru",
-      "tags": ["госуслуги", "документы"],
-      "category_ids": ["social"]
+      "tags": [
+        "госуслуги",
+        "документы"
+      ],
+      "category_ids": [
+        "social"
+      ]
     },
     {
       "id": "test-gosuslugi-3",
@@ -417,8 +633,13 @@
       "type": "site",
       "owner": "Минцифры России",
       "link": "https://www.gosuslugi.ru",
-      "tags": ["госуслуги", "документы"],
-      "category_ids": ["housing"]
+      "tags": [
+        "госуслуги",
+        "документы"
+      ],
+      "category_ids": [
+        "housing"
+      ]
     },
     {
       "id": "test-gosuslugi-4",
@@ -428,8 +649,13 @@
       "type": "site",
       "owner": "Минцифры России",
       "link": "https://www.gosuslugi.ru",
-      "tags": ["госуслуги", "документы"],
-      "category_ids": ["transport"]
+      "tags": [
+        "госуслуги",
+        "документы"
+      ],
+      "category_ids": [
+        "transport"
+      ]
     },
     {
       "id": "test-gosuslugi-5",
@@ -439,8 +665,13 @@
       "type": "site",
       "owner": "Минцифры России",
       "link": "https://www.gosuslugi.ru",
-      "tags": ["госуслуги", "документы"],
-      "category_ids": ["health"]
+      "tags": [
+        "госуслуги",
+        "документы"
+      ],
+      "category_ids": [
+        "health"
+      ]
     },
     {
       "id": "test-gosuslugi-6",
@@ -450,8 +681,13 @@
       "type": "site",
       "owner": "Минцифры России",
       "link": "https://www.gosuslugi.ru",
-      "tags": ["госуслуги", "документы"],
-      "category_ids": ["culture"]
+      "tags": [
+        "госуслуги",
+        "документы"
+      ],
+      "category_ids": [
+        "culture"
+      ]
     },
     {
       "id": "test-gosuslugi-7",
@@ -461,8 +697,13 @@
       "type": "site",
       "owner": "Минцифры России",
       "link": "https://www.gosuslugi.ru",
-      "tags": ["госуслуги", "документы"],
-      "category_ids": ["ecology"]
+      "tags": [
+        "госуслуги",
+        "документы"
+      ],
+      "category_ids": [
+        "ecology"
+      ]
     },
     {
       "id": "test-gosuslugi-8",
@@ -472,8 +713,13 @@
       "type": "site",
       "owner": "Минцифры России",
       "link": "https://www.gosuslugi.ru",
-      "tags": ["госуслуги", "документы"],
-      "category_ids": ["incidents"]
+      "tags": [
+        "госуслуги",
+        "документы"
+      ],
+      "category_ids": [
+        "incidents"
+      ]
     },
     {
       "id": "test-gosuslugi-9",
@@ -483,8 +729,13 @@
       "type": "site",
       "owner": "Минцифры России",
       "link": "https://www.gosuslugi.ru",
-      "tags": ["госуслуги", "документы"],
-      "category_ids": ["family"]
+      "tags": [
+        "госуслуги",
+        "документы"
+      ],
+      "category_ids": [
+        "family"
+      ]
     },
     {
       "id": "test-gosuslugi-10",
@@ -494,8 +745,13 @@
       "type": "site",
       "owner": "Минцифры России",
       "link": "https://www.gosuslugi.ru",
-      "tags": ["госуслуги", "документы"],
-      "category_ids": ["education"]
+      "tags": [
+        "госуслуги",
+        "документы"
+      ],
+      "category_ids": [
+        "education"
+      ]
     },
     {
       "id": "test-gosuslugi-11",
@@ -505,8 +761,13 @@
       "type": "site",
       "owner": "Минцифры России",
       "link": "https://www.gosuslugi.ru",
-      "tags": ["госуслуги", "документы"],
-      "category_ids": ["business"]
+      "tags": [
+        "госуслуги",
+        "документы"
+      ],
+      "category_ids": [
+        "business"
+      ]
     }
   ],
   "support": {
