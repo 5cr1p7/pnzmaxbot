@@ -155,8 +155,7 @@
     {
       "id": "transport",
       "name": "Транспорт",
-      "icon": "transport.png",
-      "show_on_main": true
+      "icon": "transport.png"
     },
     {
       "id": "health",
