@@ -95,6 +95,12 @@
   ],
   "categories": [
     {
+      "id": "federal",
+      "name": "Федеральные органы, учреждения, фонды",
+      "icon": "federal.png",
+      "show_on_main": true
+    },
+    {
       "id": "omsu",
       "name": "Органы местного самоуправления",
       "icon": "omsu.png",
@@ -110,12 +116,6 @@
       "id": "podved",
       "name": "Государственные и муниципальные учреждения (ГБУ, МБУ)",
       "icon": "bupo.png",
-      "show_on_main": true
-    },
-    {
-      "id": "federal",
-      "name": "Федеральные органы, учреждения, фонды",
-      "icon": "federal.png",
       "show_on_main": true
     },
     {
