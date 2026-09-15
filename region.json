@@ -15,6 +15,23 @@
       ]
     },
     {
+      "id": "lkazakova",
+      "name": "Лариса Казакова",
+      "description": "Официальный канал Министра образования Пензенской области.",
+      "icon": "kazakova.png",
+      "type": "channel",
+      "owner": "Правительство Пензенской области",
+      "link": "https://max.ru/join/0DEURDs8YfoA4XBCeI1b1WzYHxEyN7tKPGnKQacEIyQ",
+      "tags": [
+        "пенза",
+        "глава",
+        "новости",
+        "власть",
+        "образование",
+        "школа"
+      ]
+    },
+    {
       "id": "odenisov",
       "name": "Олег Денисов",
       "description": "Официальный канал главы города Пензы.",
