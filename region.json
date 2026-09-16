@@ -18810,6 +18810,7 @@
       "link": "https://max.ru/mfcpnz_max_bot",
       "category_ids": [
         "sozial",
+        "bots",
         "mfz"
       ],
       "tags": [
@@ -18832,6 +18833,22 @@
       ],
       "tags": [
         "Здравоохранения",
+        "здоровье"
+      ]
+    },
+    {
+      "id": "bot-zhkh",
+      "name": "Домовой помощник ЖКХ",
+      "description": "Бот помогает быстро найти чат вашего дома по адресу",
+      "icon": "bot-zhkh.jpg",
+      "type": "chatbot",
+      "owner": "Министерство жилищно-коммунального хозяйства и гражданской защиты населения Пензенской области",
+      "link": "https://max.ru/zhkh_penza_bot",
+      "category_ids": [
+        "bots"
+      ],
+      "tags": [
+        "жкх",
         "здоровье"
       ]
     },
